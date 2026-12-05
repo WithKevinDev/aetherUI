@@ -1,0 +1,18 @@
+A.Icons.Register("Navigation", {
+	Home = "\u{2302}",
+	Settings = "\u{2699}",
+	Search = "\u{2315}",
+	Menu = "\u{2630}",
+	Tabs = "\u{25A4}",
+	Layers = "\u{2261}",
+	Compass = "\u{2736}",
+	Dashboard = "\u{25A6}",
+	Back = "\u{2190}",
+	Forward = "\u{2192}",
+	Up = "\u{2191}",
+	Down = "\u{2193}",
+	Expand = "\u{25BC}",
+	Grid = "\u{25A9}",
+	User = "\u{263A}",
+	Map = "\u{25C8}",
+})
