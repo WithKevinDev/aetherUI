@@ -1,0 +1,25 @@
+-- True #000000 pitch-black with minimal borders
+A.ThemeEngine.Register({
+	Name = "MidnightOLED",
+	Description = "True #000000 pitch-black with minimal borders",
+	Dark = true,
+	Colors = {
+		Background = Color3.fromHex("#000000"),
+		Surface = Color3.fromHex("#0A0A0A"),
+		Surface2 = Color3.fromHex("#121212"),
+		Stroke = Color3.fromHex("#2A2A2A"),
+		Text = Color3.fromHex("#F2F2F2"),
+		SubText = Color3.fromHex("#7A7A7A"),
+		Accent = Color3.fromHex("#3DA9FC"),
+		Accent2 = Color3.fromHex("#7B61FF"),
+		Danger = Color3.fromHex("#FF5C5C"),
+		Success = Color3.fromHex("#4ADE80"),
+		Warning = Color3.fromHex("#FBBF24"),
+	},
+	Transparency = {Window = 0.0, Surface = 0.0, Surface2 = 0.0, Stroke = 0.3},
+	Specular = {Angle = 45, Strength = 0.15},
+	Blur = 0,
+	Glow = 0.1,
+	Radius = 10,
+	Font = "Inter",
+})

@@ -1,0 +1,25 @@
+-- Dark ruby glass with sharp scarlet accents
+A.ThemeEngine.Register({
+	Name = "CrimsonVelvet",
+	Description = "Dark ruby glass with sharp scarlet accents",
+	Dark = true,
+	Colors = {
+		Background = Color3.fromHex("#12060A"),
+		Surface = Color3.fromHex("#1E0A10"),
+		Surface2 = Color3.fromHex("#2A0F18"),
+		Stroke = Color3.fromHex("#FF3B5C"),
+		Text = Color3.fromHex("#FBE9ED"),
+		SubText = Color3.fromHex("#B98592"),
+		Accent = Color3.fromHex("#E11D48"),
+		Accent2 = Color3.fromHex("#FF5C7A"),
+		Danger = Color3.fromHex("#FF4D6D"),
+		Success = Color3.fromHex("#3DD68C"),
+		Warning = Color3.fromHex("#FFB02E"),
+	},
+	Transparency = {Window = 0.2, Surface = 0.32, Surface2 = 0.42, Stroke = 0.6},
+	Specular = {Angle = 45, Strength = 0.6},
+	Blur = 14,
+	Glow = 0.7,
+	Radius = 10,
+	Font = "Gotham",
+})

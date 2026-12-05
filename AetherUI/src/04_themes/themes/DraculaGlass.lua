@@ -1,0 +1,25 @@
+-- High-contrast purple and pink translucent theme
+A.ThemeEngine.Register({
+	Name = "DraculaGlass",
+	Description = "High-contrast purple and pink translucent theme",
+	Dark = true,
+	Colors = {
+		Background = Color3.fromHex("#282A36"),
+		Surface = Color3.fromHex("#343746"),
+		Surface2 = Color3.fromHex("#44475A"),
+		Stroke = Color3.fromHex("#6272A4"),
+		Text = Color3.fromHex("#F8F8F2"),
+		SubText = Color3.fromHex("#9AA0C0"),
+		Accent = Color3.fromHex("#BD93F9"),
+		Accent2 = Color3.fromHex("#FF79C6"),
+		Danger = Color3.fromHex("#FF5555"),
+		Success = Color3.fromHex("#50FA7B"),
+		Warning = Color3.fromHex("#F1FA8C"),
+	},
+	Transparency = {Window = 0.15, Surface = 0.25, Surface2 = 0.35, Stroke = 0.4},
+	Specular = {Angle = 45, Strength = 0.5},
+	Blur = 12,
+	Glow = 0.5,
+	Radius = 12,
+	Font = "Gotham",
+})
