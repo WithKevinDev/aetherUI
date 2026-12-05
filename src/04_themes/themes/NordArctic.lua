@@ -1,0 +1,25 @@
+-- Nordic cool-blue matte glass palette
+A.ThemeEngine.Register({
+	Name = "NordArctic",
+	Description = "Nordic cool-blue matte glass palette",
+	Dark = true,
+	Colors = {
+		Background = Color3.fromHex("#2E3440"),
+		Surface = Color3.fromHex("#3B4252"),
+		Surface2 = Color3.fromHex("#434C5E"),
+		Stroke = Color3.fromHex("#4C566A"),
+		Text = Color3.fromHex("#ECEFF4"),
+		SubText = Color3.fromHex("#9AA5BD"),
+		Accent = Color3.fromHex("#88C0D0"),
+		Accent2 = Color3.fromHex("#81A1C1"),
+		Danger = Color3.fromHex("#BF616A"),
+		Success = Color3.fromHex("#A3BE8C"),
+		Warning = Color3.fromHex("#EBCB8B"),
+	},
+	Transparency = {Window = 0.1, Surface = 0.15, Surface2 = 0.2, Stroke = 0.3},
+	Specular = {Angle = 45, Strength = 0.25},
+	Blur = 4,
+	Glow = 0.15,
+	Radius = 8,
+	Font = "Inter",
+})

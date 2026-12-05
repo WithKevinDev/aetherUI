@@ -1,0 +1,25 @@
+-- Deep forest smoked glass with mint specular rims
+A.ThemeEngine.Register({
+	Name = "EmeraldMist",
+	Description = "Deep forest smoked glass with mint specular rims",
+	Dark = true,
+	Colors = {
+		Background = Color3.fromHex("#07140F"),
+		Surface = Color3.fromHex("#0E2219"),
+		Surface2 = Color3.fromHex("#143024"),
+		Stroke = Color3.fromHex("#7FFFD4"),
+		Text = Color3.fromHex("#E3F7EE"),
+		SubText = Color3.fromHex("#7FA894"),
+		Accent = Color3.fromHex("#34D399"),
+		Accent2 = Color3.fromHex("#A7F3D0"),
+		Danger = Color3.fromHex("#F87171"),
+		Success = Color3.fromHex("#4ADE80"),
+		Warning = Color3.fromHex("#FBBF24"),
+	},
+	Transparency = {Window = 0.2, Surface = 0.32, Surface2 = 0.42, Stroke = 0.7},
+	Specular = {Angle = 45, Strength = 0.7},
+	Blur = 16,
+	Glow = 0.5,
+	Radius = 14,
+	Font = "Gotham",
+})
